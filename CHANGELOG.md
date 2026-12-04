@@ -7,9 +7,8 @@ major version.
 
 ## [1.0.0] - 2026-12-04
 
-First release. Passbook is the model-agnostic successor to
-[explain-usage](https://github.com/makego-co/claude-explain-usage) 1.1.0, which
-stays available for Claude-only setups.
+First release. Passbook is the model-agnostic successor to explain-usage 1.1.0,
+an earlier Claude-only skill.
 
 ### Added
 - Readers for OpenAI Codex CLI rollouts and Google Gemini CLI sessions, next to

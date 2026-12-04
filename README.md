@@ -93,7 +93,7 @@ For chat apps that take an upload, build the zip:
 bash passbook/tools/build.sh      # dist/passbook.zip (folder at the top) and dist/passbook-flat.zip (SKILL.md at the root)
 ```
 
-The [Releases](https://github.com/makego-co/passbook/releases) page carries both files for each version.
+Upload `passbook.zip` where the app asks for a skill folder in a zip, or `passbook-flat.zip` where it wants `SKILL.md` at the root.
 
 ## Setup by vendor
 
@@ -425,7 +425,7 @@ The files in `tests/golden/` pin the format. A change that alters them changes t
 
 ## Lineage
 
-Passbook is the model-agnostic successor to [explain-usage](https://github.com/makego-co/claude-explain-usage), which stays available for Claude-only setups. Format 2 keeps format 1's lines, labels and fixed sentences; line 1 now opens with `PASSBOOK` and line 5 names the weight profile.
+Passbook is the model-agnostic successor to explain-usage, an earlier Claude-only skill that it replaces. Format 2 keeps format 1's lines, labels and fixed sentences; line 1 now opens with `PASSBOOK` and line 5 names the weight profile.
 
 ## License
 
