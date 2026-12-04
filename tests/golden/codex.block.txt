@@ -1,0 +1,16 @@
+PASSBOOK  turn 2  [transcript]
+context    [#...................]    6%  ~23k / 400k
+risk       low  (low <50 | watch 50-70 | high >70)
+this turn  in ~10k  out ~600  tools 2
+session    8 req  weighted ~62k  w=openai
+tokens     in 34k  cache-w 0  cache-r 121k  out 2.7k
+
+where it went (% of weighted)
+instructions    [##############......]   68.9%
+conversation    [#...................]    2.7%
+files+commands  [#####...............]   24.4%
+web research    [....................]    0.3%
+connectors      [#...................]    3.5%
+subagents       [....................]    0.2%
+other           [....................]    0.0%
+basis      totals=transcript split=estimated window=known

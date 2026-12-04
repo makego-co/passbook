@@ -1,0 +1,35 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Validate the skill against the Agent Skills spec
+        run: python tools/validate_skill.py skills/passbook
+      - name: Run tests
+        run: python -m unittest discover -s tests -v
+      - name: Smoke test the CLI
+        run: |
+          python skills/passbook/scripts/passbook.py render --json tests/fixtures/measured.json
+          python skills/passbook/scripts/passbook.py log --file tests/fixtures/codex-rollout.jsonl --format tag
+          python skills/passbook/scripts/passbook.py log --file tests/fixtures/gemini-session.jsonl --format tag
+      - name: Build the upload packages
+        run: bash tools/build.sh

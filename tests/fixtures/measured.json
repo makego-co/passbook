@@ -1,0 +1,19 @@
+{
+  "turn": 2,
+  "basis": {"totals": "measured", "split": "measured"},
+  "context": {"used": 372000},
+  "turn_usage": {"in": 41000, "out": 9200, "tools": 12},
+  "session": {"requests": 16, "input": 34, "cache_write": 283171, "cache_read": 4884308, "output": 83421},
+  "groups": {
+    "Claude's instructions": 34.7,
+    "Files and commands": 30.1,
+    "Web research": 20.2,
+    "Google Drive": 3.7,
+    "Research task launch": 3.6,
+    "Artifacts": 1.8,
+    "Memory": 1.3,
+    "Firecrawl": 1.2,
+    "The conversation": 2.3,
+    "Everything else": 1.2
+  }
+}

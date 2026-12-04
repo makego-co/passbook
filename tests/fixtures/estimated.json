@@ -1,0 +1,6 @@
+{
+  "turn": 1,
+  "basis": {"totals": "estimated"},
+  "context": {"used": 148000, "window": 200000},
+  "turn_usage": {"in": 148000, "out": 6000, "tools": 9}
+}

@@ -1,0 +1,13 @@
+{
+  "name": "makego-skills",
+  "owner": {
+    "name": "MakeGo Co."
+  },
+  "plugins": [
+    {
+      "name": "passbook",
+      "source": "./",
+      "description": "Where this session's tokens went, in one fixed ASCII block: identical on every call, model and surface."
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "sessionId": "6577c6cc-dfe2-42f1-a861-ff475f3dc692",
+  "projectHash": "7bf1664fd227f3ccca27efcaffc3225990adc35edcf3ffcb8c5b2624c3749ced",
+  "startTime": "2026-12-04T10:00:00.000Z",
+  "lastUpdated": "2026-12-04T10:14:00.000Z",
+  "messages": [
+    {
+      "id": "u1",
+      "timestamp": "2026-12-04T10:01:00.000Z",
+      "type": "user",
+      "content": "Summarize the README and check the latest release notes"
+    },
+    {
+      "id": "g1",
+      "timestamp": "2026-12-04T10:02:00.000Z",
+      "type": "gemini",
+      "content": "",
+      "model": "gemini-3.1-pro",
+      "thoughts": [
+        {
+          "subject": "Planning",
+          "description": "Read the README first.",
+          "timestamp": "2026-12-04T10:03:00.000Z"
+        }
+      ],
+      "toolCalls": [
+        {
+          "id": "t1",
+          "name": "read_file",
+          "args": {
+            "absolute_path": "/work/demo/README.md"
+          },
+          "status": "success",
+          "timestamp": "2026-12-04T10:04:00.000Z",
+          "result": [
+            {
+              "functionResponse": {
+                "id": "t1",
+                "name": "read_file",
+                "response": {
+                  "output": "readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme readme re"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "tokens": {
+        "input": 9000,
+        "output": 40,
+        "cached": 0,
+        "thoughts": 120,
+        "tool": 0,
+        "total": 9160
+      }
+    },
+    {
+      "id": "g2",
+      "timestamp": "2026-12-04T10:05:00.000Z",
+      "type": "gemini",
+      "content": "",
+      "model": "gemini-3.1-pro",
+      "toolCalls": [
+        {
+          "id": "t2",
+          "name": "google_web_search",
+          "args": {
+            "query": "demo latest release"
+          },
+          "status": "success",
+          "timestamp": "2026-12-04T10:06:00.000Z",
+          "result": [
+            {
+              "functionResponse": {
+                "id": "t2",
+                "name": "google_web_search",
+                "response": {
+                  "output": "search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search search sear"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "tokens": {
+        "input": 10400,
+        "output": 30,
+        "cached": 8000,
+        "thoughts": 80,
+        "tool": 0,
+        "total": 10510
+      }
+    },
+    {
+      "id": "g3",
+      "timestamp": "2026-12-04T10:07:00.000Z",
+      "type": "gemini",
+      "content": "",
+      "model": "gemini-3.1-pro",
+      "toolCalls": [
+        {
+          "id": "t3",
+          "name": "github__get_release",
+          "args": {
+            "repo": "demo/demo"
+          },
+          "status": "success",
+          "timestamp": "2026-12-04T10:08:00.000Z",
+          "result": [
+            {
+              "functionResponse": {
+                "id": "t3",
+                "name": "github__get_release",
+                "response": {
+                  "output": "release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release release rele"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "tokens": {
+        "input": 11300,
+        "output": 35,
+        "cached": 10000,
+        "thoughts": 60,
+        "tool": 0,
+        "total": 11395
+      }
+    },
+    {
+      "id": "g4",
+      "timestamp": "2026-12-04T10:09:00.000Z",
+      "type": "gemini",
+      "model": "gemini-3.1-pro",
+      "content": "Here is the summary. summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summary summ",
+      "tokens": {
+        "input": 12000,
+        "output": 420,
+        "cached": 11000,
+        "thoughts": 150,
+        "tool": 0,
+        "total": 12570
+      }
+    },
+    {
+      "id": "u2",
+      "timestamp": "2026-12-04T10:10:00.000Z",
+      "type": "user",
+      "content": "Thanks. Save that as notes.md"
+    },
+    {
+      "id": "g5",
+      "timestamp": "2026-12-04T10:11:00.000Z",
+      "type": "gemini",
+      "content": "",
+      "model": "gemini-3.1-pro",
+      "toolCalls": [
+        {
+          "id": "t4",
+          "name": "write_file",
+          "args": {
+            "file_path": "/work/demo/notes.md",
+            "content": "notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes notes "
+          },
+          "status": "success",
+          "timestamp": "2026-12-04T10:12:00.000Z",
+          "result": [
+            {
+              "functionResponse": {
+                "id": "t4",
+                "name": "write_file",
+                "response": {
+                  "output": "Successfully wrote notes.md"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "tokens": {
+        "input": 12700,
+        "output": 400,
+        "cached": 12000,
+        "thoughts": 50,
+        "tool": 0,
+        "total": 13150
+      }
+    },
+    {
+      "id": "i1",
+      "timestamp": "2026-12-04T10:13:00.000Z",
+      "type": "info",
+      "content": "Checkpoint saved."
+    },
+    {
+      "id": "g6",
+      "timestamp": "2026-12-04T10:14:00.000Z",
+      "type": "gemini",
+      "content": "Saved.",
+      "model": "gemini-3.1-pro",
+      "tokens": {
+        "input": 13150,
+        "output": 5,
+        "cached": 12500,
+        "thoughts": 0,
+        "tool": 0,
+        "total": 13155
+      }
+    }
+  ]
+}

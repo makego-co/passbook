@@ -1,0 +1,16 @@
+PASSBOOK  turn 2  [transcript]
+context    [....................]    2%  ~17k / 1.00M
+risk       low  (low <50 | watch 50-70 | high >70)
+this turn  in ~1.2k  out ~970  tools 2
+session    8 req  weighted ~66k  w=anthropic
+tokens     in 40  cache-w 22k  cache-r 89k  out 2.6k
+
+where it went (% of weighted)
+instructions    [###########.........]   55.9%
+conversation    [....................]    0.7%
+files+commands  [##..................]   10.1%
+web research    [##..................]    8.7%
+connectors      [....................]    2.1%
+subagents       [#####...............]   22.5%
+other           [....................]    0.0%
+basis      totals=transcript split=estimated window=alert

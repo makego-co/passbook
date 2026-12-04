@@ -1,0 +1,7 @@
+# Optional metadata read by OpenAI Codex and ChatGPT. Other hosts ignore this file.
+interface:
+  display_name: "Passbook"
+  short_description: "Where this session's tokens went, in one fixed ASCII block"
+  default_prompt: "Run passbook and print the usage block."
+policy:
+  allow_implicit_invocation: true

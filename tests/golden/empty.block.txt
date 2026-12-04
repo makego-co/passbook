@@ -1,0 +1,16 @@
+PASSBOOK  turn n/a  [n/a]
+context    [....................]   n/a  n/a / 1.00M
+risk       n/a  (low <50 | watch 50-70 | high >70)
+this turn  in n/a  out n/a  tools n/a
+session    n/a req  weighted n/a  w=anthropic
+tokens     in n/a  cache-w n/a  cache-r n/a  out n/a
+
+where it went (% of weighted)
+instructions    [....................]    n/a
+conversation    [....................]    n/a
+files+commands  [....................]    n/a
+web research    [....................]    n/a
+connectors      [....................]    n/a
+subagents       [....................]    n/a
+other           [....................]    n/a
+basis      totals=n/a split=n/a window=alert
